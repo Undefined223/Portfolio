@@ -54,7 +54,7 @@ const ContactSection = () => {
   ];
 
   return (
-    <section ref={sectionRef} className="relative py-24 bg-transparent overflow-hidden">
+    <section ref={sectionRef} id="contact" className="relative py-24 bg-transparent overflow-hidden">
       {/* Background Effects */}
       <div className="absolute inset-0 opacity-30">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-xl animate-pulse"></div>
@@ -66,16 +66,17 @@ const ContactSection = () => {
         <div className="text-center mb-16 animate-on-scroll">
           <h2 className="text-5xl md:text-6xl font-bold mb-6">
             <span className="bg-gradient-to-r from-blue-400 via-purple-500 to-indigo-500 bg-clip-text text-transparent">
-              Let's Create
+              Let&apos;s Create
             </span>
             <br />
             <span className="text-white">Something Amazing</span>
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-500 mx-auto mb-6 rounded-full"></div>
+
           <p className="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Ready to bring your ideas to life? I'm here to help transform your vision into reality.
-            Let's discuss your next project and make it extraordinary.
+            Ready to bring your ideas to life? I&apos;m here to help transform your vision into reality.
+            Let&apos;s discuss your next project and make it extraordinary.
           </p>
+
         </div>
 
         {/* Contact Info + Social */}

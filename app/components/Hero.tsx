@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import { Mail } from "lucide-react";
 import gsap from "gsap";
+import Image from "next/image";
 
 export default function Hero() {
   const heroRef = useRef<HTMLDivElement | null>(null);
@@ -23,10 +24,9 @@ export default function Hero() {
         .split("")
         .map(
           (char) =>
-            `<span class="inline-block opacity-0 ${
-              addGradient
-                ? "bg-gradient-to-r from-indigo-400 to-purple-500 bg-clip-text text-transparent"
-                : ""
+            `<span class="inline-block opacity-0 ${addGradient
+              ? "bg-gradient-to-r from-indigo-400 to-purple-500 bg-clip-text text-transparent"
+              : ""
             }">${char === " " ? "&nbsp;" : char}</span>`
         )
         .join("");
@@ -150,11 +150,14 @@ export default function Hero() {
         {/* Right — avatar */}
         <div className="relative flex justify-center">
           <div className="absolute inset-0 bg-gradient-to-tr from-indigo-400/30 to-purple-500/30 rounded-full blur-3xl animate-pulse"></div>
-          <img
+          <Image
             src="/aaa.png"
             alt="Majd Belaidi"
+            width={320}          // replace with your desired width
+            height={320}         // replace with your desired height
             className="relative w-64 h-64 md:w-80 md:h-80 rounded-full object-cover shadow-2xl border-4 border-white/10"
           />
+
         </div>
       </div>
     </section>

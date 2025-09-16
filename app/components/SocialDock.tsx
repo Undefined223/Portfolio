@@ -22,12 +22,12 @@ export default function SocialDock() {
   return (
     <div
       ref={dockRef}
-      className="fixed left-4 top-1/2 -translate-y-1/2 flex flex-col gap-4 items-center bg-transparent"
+      className="fixed left-4 top-1/2 -translate-y-1/2 flex flex-col gap-4 items-center bg-transparent opacity-45 z-[99999999999]"
     >
-      <Link href="https://github.com/yourusername" target="_blank" aria-label="GitHub" className="group">
+      <Link href="https://github.com/Undefined223" target="_blank" aria-label="GitHub" className="group">
         <Github className="h-7 w-7 transition-transform group-hover:scale-110 text-gray-300" />
       </Link>
-      <Link href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn" className="group">
+      <Link href="https://www.linkedin.com/in/majd-belaidi-85712b262/" target="_blank" aria-label="LinkedIn" className="group">
         <Linkedin className="h-7 w-7 transition-transform group-hover:scale-110 text-gray-300" />
       </Link>
     </div>

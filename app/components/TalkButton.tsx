@@ -1,10 +1,9 @@
-"use client";
+'use client';
 import { useEffect, useRef } from "react";
-import Link from "next/link";
 import gsap from "gsap";
 
 export default function TalkButton() {
-  const btnRef = useRef<HTMLAnchorElement | null>(null);
+  const btnRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
     const el = btnRef.current!;
@@ -18,18 +17,25 @@ export default function TalkButton() {
     });
   }, []);
 
+  const scrollToContact = () => {
+    const contactSection = document.getElementById("contact");
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
-    <Link
+    <button
       ref={btnRef}
-      href="/contact"
+      onClick={scrollToContact}
       className="fixed bottom-8 right-8 h-16 w-16 rounded-full 
                  bg-gradient-to-br from-indigo-500 to-purple-500 
                  shadow-lg shadow-indigo-500/40 
                  flex items-center justify-center text-white font-semibold 
-                 hover:scale-110 active:scale-95 transition-transform"
+                 hover:scale-110 active:scale-95 transition-transform cursor-pointer z-[999999999999]"
       aria-label="Let’s Talk"
     >
       💬
-    </Link>
+    </button>
   );
 }

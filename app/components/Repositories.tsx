@@ -97,8 +97,9 @@ const ProjectsSection = ({ repositories }: ProjectsSectionProps) => {
                     </h2>
                     <div className="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-500 mx-auto mb-6 rounded-full"></div>
                     <p className="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-                        A selection of projects I've worked on, showcasing my skills in full-stack development and modern technologies.
+                        A selection of projects I&apos;ve worked on, showcasing my skills in full-stack development and modern technologies.
                     </p>
+
                 </div>
 
                 {/* Projects Grid */}
