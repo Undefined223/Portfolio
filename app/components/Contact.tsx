@@ -43,14 +43,13 @@ const ContactSection = () => {
       icon: MapPin,
       label: 'Location',
       value: 'Tunisia',
-      href: '#',
       color: 'from-purple-400 to-indigo-500'
     }
   ];
 
   const socialLinks = [
-    { icon: Github, label: 'GitHub', href: '#', color: 'hover:text-gray-300' },
-    { icon: Linkedin, label: 'LinkedIn', href: '#', color: 'hover:text-blue-400' }
+    { icon: Github, label: 'GitHub', href: 'https://github.com/Undefined223', color: 'hover:text-gray-300' },
+    { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/in/majd-belaidi-85712b262/', color: 'hover:text-blue-400' }
   ];
 
   return (

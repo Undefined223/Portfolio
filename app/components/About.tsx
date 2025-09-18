@@ -81,25 +81,7 @@ const AboutSection: React.FC = () => {
         </div>
 
         {/* Personal Touch */}
-        <p
-          data-anim
-          className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8"
-        >
-          The projects that excite me the most are <strong>E-commerce platforms</strong> 
-          — I enjoy building systems that connect people, products, and technology seamlessly. 
-          My ultimate goal is to be successful in this field, whether that means 
-          working remotely with great teams or building my own startup from the ground up.
-        </p>
-
-        <p
-          data-anim
-          className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed"
-        >
-          When I’m not coding, you’ll probably find me at the <strong>gym</strong>, 
-          competing in a game of <strong>chess</strong>, or diving into the latest 
-          <strong> video games</strong>. I believe balance and curiosity fuel creativity, 
-          and I bring that mindset into everything I build.
-        </p>
+        
       </div>
     </section>
   );

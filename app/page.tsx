@@ -12,7 +12,7 @@ export default function HomePage() {
     <main className="relative min-h-screen overflow-hidden">
       <Background3D />
       <SocialDock />
-      <TalkButton />
+      {/* <TalkButton /> */}
       <Hero />
       <TopSkillsSection/>
       <AboutSection/>

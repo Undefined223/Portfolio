@@ -86,7 +86,7 @@ const ProjectsSection = ({ repositories }: ProjectsSectionProps) => {
     };
 
     return (
-        <section ref={sectionRef} className="relative py-24 bg-transparent overflow-hidden">
+        <section ref={sectionRef} id='projects' className="relative py-24 bg-transparent overflow-hidden">
             <div className="container mx-auto px-6 relative z-10">
                 {/* Header */}
                 <div className="text-center mb-16 animate-on-scroll">

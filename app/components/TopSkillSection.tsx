@@ -70,7 +70,7 @@ const ServicesSection: React.FC = () => {
           </div>
 
           <h1 className="text-5xl md:text-7xl font-black bg-gradient-to-r from-gray-200 via-blue-300 to-indigo-300 bg-clip-text text-transparent leading-tight mb-4">
-            My Top Skills
+            Areas of Expertise
           </h1>
 
           <p className="text-xl text-gray-300 dark:text-gray-300 max-w-2xl mx-auto leading-relaxed">

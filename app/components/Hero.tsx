@@ -6,7 +6,12 @@ import Image from "next/image";
 
 export default function Hero() {
   const heroRef = useRef<HTMLDivElement | null>(null);
-
+const scrollToProjects = () => {
+    const projectsSection = document.getElementById("projects");
+    if (projectsSection) {
+      projectsSection.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   useEffect(() => {
     if (!heroRef.current) return;
 
@@ -139,7 +144,7 @@ export default function Hero() {
               Download CV
             </a>
             <a
-              href="#projects"
+              onClick={scrollToProjects}
               className="px-5 py-3 rounded-lg border border-gray-600 text-gray-300 hover:bg-gray-800/50 transition"
             >
               View Projects
